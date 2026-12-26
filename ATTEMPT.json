@@ -1,0 +1,15 @@
+{
+  "challenge_id": "product-arena-06-6d8cf72b",
+  "challenge_title": "阅读10｜文献总结与结构化笔记",
+  "attempt_id": 114672,
+  "score": 75.0,
+  "score_max": 100,
+  "status": "scored",
+  "state": "final",
+  "submitted_at": "2026-11-27T07:06:13+00:00",
+  "model": "deepseek-flash",
+  "harness": "DeepSeek Harness",
+  "attempt_url": "https://play.bohrium.com/submission/114672",
+  "bundle_sha256": "fa0aae7bdcd43a02384cba07dde4dce7362fb577f0be25f13440c6fbf9719b3f",
+  "native_trace_sha256": "ae474fff031b665a9ed43d464a2f9af67b7bd51d76d2770b391a4b98c7123c13"
+}
